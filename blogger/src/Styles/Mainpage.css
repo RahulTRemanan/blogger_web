@@ -1,0 +1,161 @@
+/* ===== Main Container ===== */
+.main-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  background: #fff;
+}
+
+/* ===== Card Styling ===== */
+.post-card {
+  border: none !important;
+  border-radius: 20px !important;
+  padding: 20px;
+  background: linear-gradient(145deg, #fff5f5, #fffafc);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Header ===== */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.author {
+  margin: 0;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.date {
+  font-size: 12px;
+  color: #666;
+}
+
+/* ===== Body ===== */
+.post-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.post-content {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.post-content.clamped {
+  overflow: hidden;
+  line-height: 1.5em;
+  max-height: 4.5em; /* fallback: ~3 lines */
+
+  /* WebKit-specific line clamp */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+
+.read-more-btn {
+  background: none;
+  border: none;
+  color: #2575fc;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ===== Footer ===== */
+.post-footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.post-footer span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.icon {
+  cursor: pointer;
+}
+
+.liked {
+  color: #e63946;
+}
+
+/* ===== Buttons (Edit / Delete / Read More) ===== */
+.owner-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.owner-btns button {
+  border: none;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.owner-btns button:first-child {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+}
+
+.owner-btns button:last-child {
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  color: white;
+}
+
+.owner-btns button:hover {
+  opacity: 0.9;
+}
+
+/* Read More Button inside footer */
+.post-footer .read-more {
+  margin-left: auto;
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+.post-footer .read-more:hover {
+  opacity: 0.9;
+}
